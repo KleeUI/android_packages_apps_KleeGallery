@@ -15,4 +15,4 @@ adb install -r ./build/klee-gallery.apk
 
 ## ROM 模块
 
-将本目录放在 ROM 源码树的 `vendor/klee/apps/KleeGallery`。cupid 的产品配置通过 `PRODUCT_PACKAGES += KleeGallery` 预装相册，模块声明会覆盖 `Gallery2`。可用 `m KleeGallery` 单独编译。
+KleeUI 的公共构建清单将本仓库同步到 `packages/apps/KleeGallery`。继承 `vendor/klee/build/product/common.mk` 的产品会预装 `KleeGallery`，由模块声明替换 `Gallery2`。APK 安装在 `/product/app/KleeGallery/`。可用 `m KleeGallery` 单独编译。
